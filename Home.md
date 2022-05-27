@@ -1,5 +1,3 @@
-WIKI DEL SCAPE BOOM.
-
 # CONTENIDO DEL TRABAJO Y OBJETIVOS.
 
 El trabajo "SCAPE BOOM" consiste en un scape room virtual en el cual una bomba ha sido activada y entre uno o varios jugadores deberán desactivarla respondiendo una serie de preguntas. Estas preguntas tienen tres niveles de dificultad y, a su vez admiten unos errores máximos dependiendo de ella:
@@ -17,7 +15,7 @@ Los objetivos del trabajo eran:
 
 En el resultado final, podemos ver que se cumplen todos menos el de "recibir recompensas y penalizaciones".
 
-TUTORIAL DE USO
+# TUTORIAL DE USO
 
 1- En primer lugar aparecerá la pantalla principal presentando en juego.
 
@@ -35,7 +33,8 @@ TUTORIAL DE USO
 
 ![](https://github.com/aigora/twE105_2122-pfeb/blob/master/Images/seleccion_dificultad.png)
 
-EXPLICACIÓN DEL CÓDIGO (de arriba a abajo)
+
+# EXPLICACIÓN DEL CÓDIGO (de arriba a abajo)
 
 En primer lugar tenemos la estructura "datos" en la cual almacenamos los datos de los jugadores.
 
