@@ -49,6 +49,7 @@ typedef struct
 ````
 
 A continuación vemos las siguientes funciones:
+
 `void instrucciones()` la cual es usada para imprimir las instrucciones del juego.
 
 `int printDificultad()` cuya finalidad es imprimir los niveles de dificultad.
