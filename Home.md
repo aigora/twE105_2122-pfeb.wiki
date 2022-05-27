@@ -1,6 +1,6 @@
 # CONTENIDO DEL TRABAJO Y OBJETIVOS.
 
-El trabajo "SCAPE BOOM" consiste en un scape room virtual en el cual una bomba ha sido activada y entre uno o varios jugadores deberán desactivarla respondiendo una serie de preguntas. Estas preguntas tienen tres niveles de dificultad y, a su vez admiten unos errores máximos dependiendo de ella:
+El trabajo "SCAPE BOOM" consiste en un scape room virtual en el cual una bomba ha sido activada, entre uno o varios jugadores deberán desactivarla respondiendo una serie de preguntas. Estas preguntas tienen tres niveles de dificultad y, a su vez, admiten unos errores máximos dependiendo de ella:
 
  - Fácil: se podrá tener hasta 4 errores.
  - Media: se podrá tener hasta 2 errores.
