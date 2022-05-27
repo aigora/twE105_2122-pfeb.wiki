@@ -2,9 +2,9 @@
 
 El trabajo "SCAPE BOOM" consiste en un scape room virtual en el cual una bomba ha sido activada, entre uno o varios jugadores deberán desactivarla respondiendo una serie de preguntas. Estas preguntas tienen tres niveles de dificultad y, a su vez, admiten unos errores máximos dependiendo de ella:
 
- - Fácil: se podrá tener hasta 4 errores.
- - Media: se podrá tener hasta 2 errores.
- - Difícil: se podrá tener únicamente 1 fallo.
+ - Fácil: se podrán tener hasta 4 errores.
+ - Media: se podrán tener hasta 2 errores.
+ - Difícil: se podrá tener únicamente 1 error.
 
 Los objetivos del trabajo eran:
 
