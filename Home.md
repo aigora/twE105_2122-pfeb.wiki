@@ -57,3 +57,25 @@ A continuación vemos las siguientes funciones:
 `int preguntas(int dificultad, char *ng, int *fallos)` la cual es la más compleja y sire para imprimir los ficheros de las preguntas, comprobar si las respuestas son correctas, sumar los fallos y en caso de superar los permitidos detonar la bomba y, por último para dejar más limpio el main.
 
 
+Para abrir y mostrar el contenido de los ficheros, ya sea de la pantalla principal, las preguntas, la nuetralización o desactivación, ha sido empleado el siguiente proceso.
+```
+f = fopen("BOMABA.txt", "r");
+	if (f == NULL)
+	{
+		printf("No se he podido abrir el fichero\n");
+	}
+	while (!feof(f))
+	{
+		fgets(aux2, 100, f);
+		printf("%s", aux2);
+	}
+```
+Para ver si es la respuesta es correcta o no
+```
+if (buffer[0] != solus[j])
+		{
+			(*fallos)++;
+			if ((*fallos) >= max_fallos)
+			{
+				fclose(f);
+```
