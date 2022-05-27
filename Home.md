@@ -19,8 +19,32 @@ En el resultado final, podemos ver que se cumplen todos menos el de "recibir rec
 
 TUTORIAL DE USO
 
-1- En primer lugar, aparecerá la pantalla principal presentando en juego.
+1- En primer lugar aparecerá la pantalla principal presentando en juego.
+
 ![](https://github.com/aigora/twE105_2122-pfeb/blob/master/Images/pantalla_principal.png)
+
+2- EN segundo lugar saldrá el menú principal, pidiendo que se seleccione una de las opciones.
+
+![](https://github.com/aigora/twE105_2122-pfeb/blob/master/Images/menu_principal.png)
+
+3- En el caso de seleccionar la opción de instrucciones, estas se mostrarán en la pantalla. Por el contrario, si se selecciona la opción de "registrarme y jugar" se pedirá el numero de jugadores, los nombres y el nombre del grupo.
+
+![](https://github.com/aigora/twE105_2122-pfeb/blob/master/Images/registro.png)
+
+4- Por último, se pedirá la selección de la dificultad y aparecerán las preguntas correspondientes, si se responden correctamente respetando los errores necesarios la bomba se neutralizará con éxito y de lo contrario explotará.
+
+![](https://github.com/aigora/twE105_2122-pfeb/blob/master/Images/seleccion_dificultad.png)
+
+EXPLICACIÓN DEL CÓDIGO (de arriba a abajo)
+
+En primer lugar tenemos la estructura "datos" en la cual almacenamos los datos de los jugadores.
+
+```typedef struct
+{
+	char nombre[50];
+	char apellido1[50];
+	char apellido2[50];
+} datos;````
 
 
 
