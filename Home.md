@@ -46,6 +46,9 @@ En primer lugar tenemos la estructura "datos" en la cual almacenamos los datos d
 	char apellido2[50];
 } datos;````
 
-
+A continuación vemos las siguientes funciones:
+`void instrucciones()` la cual es usada para imprimir las instrucciones del juego.
+`int printDificultad()` cuya finalidad es imprimir los niveles de dificultad.
+`int preguntas(int dificultad, char *ng, int *fallos)` la cual es la más compleja y sire para imprimir los ficheros de las preguntas, comprobar si las respuestas son correctas, sumar los fallos y en caso de superar los permitidos detonar la bomba y, por último para dejar más limpio el main.
 
 
